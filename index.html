@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <!-- Visit counter (GoatCounter: no cookies, no personal data). Replace YOUR-CODE with your GoatCounter code. -->
+  <script data-goatcounter="https://YOUR-CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
   <!-- Decorative wandering cows in the side margins (wide screens only). See cows.js -->
@@ -25,6 +27,7 @@
       <nav class="nav" aria-label="Sections">
         <a href="#about">About</a>
         <!-- <a href="#papers">Papers</a> -->
+        <a href="#affiliations">Past affiliations</a>
         <a href="#posters">Posters</a>
         <a href="#talks">Talks</a>
       </nav>
@@ -33,7 +36,7 @@
         <li><a href="#" id="email-link">Email</a></li>
         <li><a href="assets/Kyran_Romero_CV.pdf">CV (PDF)</a></li>
         <li><a href="https://linkedin.com/in/kyran-romero">LinkedIn</a></li>
-        <li><a href="https://github.com/kyranr07">GitHub</a></li>
+        <li><a href="https://github.com/YOUR-USERNAME">GitHub</a></li>
         <!-- <li><a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a></li> -->
       </ul>
     </header>
@@ -44,12 +47,12 @@
       <section id="about">
         <h2>About</h2>
         <p>
-          I'm interested in how Indigenous communities can govern their own data in tools
-          designed with communities. My work centers on Indigenous data
-          sovereignty. Questions I ask are, who holds a community's information, who decides how it is used, and how it
-          is protected from being scraped or taken without consent. I'm especially drawn to tribal
-          archives, where knowledge lives in people, places, and practice, and to how digital
-          systems can honor that instead of flattening it.
+          I'm interested in how Indigenous communities can govern their own data in tools designed
+          with communities. My work centers on Indigenous data sovereignty. Questions I ask are, who
+          holds a community's information, who decides how it is used, and how it is protected from
+          being scraped or taken without consent. I'm especially drawn to tribal archives, where
+          knowledge lives in people, places, and practice, and to how digital systems can honor that
+          instead of flattening it.
         </p>
         <p>
           Jemez Pueblo in New Mexico is home, and it shapes why I do this work. I want to help
@@ -67,12 +70,17 @@
         </p>
       </section>
 
-      <!-- ===== Papers ===== -->
-      <!-- <section id="papers">
-        <h2>Papers</h2>
-        <p class="empty">Papers will be listed here as they are published.</p> -->
+      <!-- ===== Papers (hidden for now) =====
+        To show this section when you have a paper:
+        1. Delete this comment's opening line and the closing line marked END PAPERS.
+        2. Replace the example article with your paper's details, and delete the "empty" line
+           and the two TO ADD A PAPER note lines.
+        3. Uncomment the Papers link in the sidebar nav.
 
-        <!--
+      <section id="papers">
+        <h2>Papers</h2>
+        <p class="empty">Papers will be listed here as they are published.</p>
+
           TO ADD A PAPER: delete the "empty" line above, then copy this block.
           Newest first. Put PDFs in assets/papers/.
 
@@ -86,7 +94,32 @@
             <a href="https://github.com/YOUR-USERNAME/your-repo">Code</a>
           </p>
         </article>
-        -->
+      </section>
+      END PAPERS -->
+
+      <!-- ===== Past affiliations ===== -->
+      <section id="affiliations">
+        <h2>Past affiliations</h2>
+
+        <article class="entry">
+          <h3 class="entry-title"><a href="https://abundant-intelligences.net/">Abundant Intelligences</a></h3>
+          <p class="entry-venue">Research Assistant, Montreal, QC &middot; June 2024 – Aug. 2024 &middot; advised by Jason Edward Lewis</p>
+          <p class="entry-summary">
+            Led conversations with Indigenous community members and researchers across Montreal to
+            surface community priorities and help shape emerging frameworks for Indigenous AI.
+            Co-designed and took part in introductory workshops on Indigenous AI.
+          </p>
+        </article>
+
+        <article class="entry">
+          <h3 class="entry-title"><a href="https://mila.quebec/en/ai4humanity/applied-projects/first-languages-ai-reality">First Languages AI Reality (FLAIR)</a>, Mila – Quebec AI Institute</h3>
+          <p class="entry-venue">Machine Learning Research Intern, Montreal, QC &middot; June 2023 – Sept. 2023</p>
+          <p class="entry-summary">
+            Built speech recognition models to support Indigenous second-language learners, and
+            developed the front end of a mobile app for collecting audio in low-resource Indigenous
+            languages, with data sovereignty protections built into how the data is collected.
+          </p>
+        </article>
       </section>
 
       <!-- ===== Posters ===== -->
