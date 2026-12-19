@@ -209,8 +209,7 @@ p { margin: 0 0 1rem; }
 }
 .poster-thumb img { width: 100%; height: auto; }
 
-.entry-title a { color: inherit; text-decoration-color: var(--rule); }
-.entry-title a:hover { color: var(--accent); }
+
 
 /* ===== Talks ===== */
 .talks { list-style: none; margin: 0; padding: 0; }
